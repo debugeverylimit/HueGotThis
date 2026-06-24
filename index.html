@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hue Got This</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=Tenor+Sans&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="hero">
+  <p class="hero-eyebrow">AI COLOR CURATOR</p>
+  <h1>Hue Got This</h1>
+  <p class="hero-sub"> CURATED COLOR COMBINATIONS FOR EVERY VIBE.</p>
+</div>
+
+<div class="controls-wrap">
+  <div class="occasion-row" id="occasionRow"></div>
+</div>
+
+<div class="content-wrap"><div class="content-grid" id="contentGrid"></div></div>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <p class="modal-title">Shop this look</p>
+    <p class="modal-sub">Pick who it's for, then tap the piece to find.</p>
+    <div class="modal-pair-preview" id="modalPreview"></div>
+    <p class="modal-label">Shopping for</p>
+    <div class="gender-row">
+      <button class="gender-btn active" id="gWomen" onclick="setModalGender('women')">Women</button>
+      <button class="gender-btn" id="gMen" onclick="setModalGender('men')">Men</button>
+    </div>
+    <p class="modal-label">Which piece?</p>
+    <div class="modal-items" id="modalItems"></div>
+    <button class="modal-close" onclick="closeModal()">Close</button>
+  </div>
+</div>
+
+<div class="welcome-overlay" id="welcomeOverlay">
+  <div class="welcome-box">
+    <!--p class="welcome-eyebrow">Welcome<-->
+    <h2 class="welcome-title">STOP GUESSING WHAT GOES WITH WHAT.</h2>
+    <p class="welcome-sub">PICK YOUR VIBE. TAP A COMBO. SHOP THE LOOK.</p>
+    <button class="welcome-btn" onclick="closeWelcome()">Let's go</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"><span id="toastText">Opening Google...</span></div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
