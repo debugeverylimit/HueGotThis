@@ -12,7 +12,7 @@ A curated outfit color matching tool that helps you stop guessing what colors go
 
 Most people default to the same 3 outfits not because they lack clothes, but because they lack confidence in pairing colors.
 
-Based on a [25-respondent survey](https://forms.gle/Tqy1cavsR4PxqhwJ8) from tier-1 Indian cities:
+Based on a [25-respondent survey](https://forms.gle/Tqy1cavsR4PxqhwJ8) from Indian cities:
 
 - **88%** have avoided wearing clothes because they weren't sure what matched
 - **72%** are not fully confident choosing colors for occasions
